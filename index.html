@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BizOne - Single Page Business Landing</title>
+    <meta
+      name="description"
+      content="Clean and modern single-page business template. HTML/CSS/JS, responsive, fast, and easy to customize."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="container nav">
+        <div class="brand"><span class="brand-icon"></span> BizOne</div>
+        <nav aria-label="Primary">
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <a class="btn nav-cta" href="#contact" aria-label="Contact sales"
+          >Contact</a
+        >
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <span class="chip">New • v1.0</span>
+            <h1>Launch your business website in minutes.</h1>
+            <p>
+              Clean, modern, and responsive single-page template built with
+              semantic HTML, lightweight CSS, and vanilla JS. Perfect for
+              company, agency, consulting, education, and health businesses.
+            </p>
+            <div style="display: flex; gap: 0.6rem; margin-top: 1rem">
+              <a class="btn" href="#pricing">Get Started</a>
+              <a class="btn secondary" href="#features">See Features</a>
+            </div>
+            <div class="stats">
+              <div class="stat">
+                <div class="num">98</div>
+                <div>PageSpeed score*</div>
+              </div>
+              <div class="stat">
+                <div class="num"><span aria-hidden="true">&lt; </span>30KB</div>
+                <div>CSS + JS (gz)</div>
+              </div>
+              <div class="stat">
+                <div class="num">A11y</div>
+                <div>Accessible basics</div>
+              </div>
+            </div>
+          </div>
+          <div class="card" aria-label="template preview">
+            <img
+              src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1200&auto=format&fit=crop"
+              alt="Team working in an office"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features">
+      <div class="container">
+        <h2>Features that help you ship faster</h2>
+        <p class="lead">
+          Reusable sections, mobile-first components, and clean code so you can
+          publish and iterate quickly.
+        </p>
+        <div class="features" role="list">
+          <div class="feature" role="listitem">
+            <div class="icon" aria-hidden="true">1</div>
+            <h3>Responsive Layout</h3>
+            <p>
+              Fluid grid that adapts beautifully to phones, tablets, and
+              desktops.
+            </p>
+          </div>
+          <div class="feature" role="listitem">
+            <div class="icon" aria-hidden="true">2</div>
+            <h3>SEO Friendly</h3>
+            <p>Semantic markup and fast loading for better discoverability.</p>
+          </div>
+          <div class="feature" role="listitem">
+            <div class="icon" aria-hidden="true">3</div>
+            <h3>Vanilla JS</h3>
+            <p>No heavy frameworks. Easy to extend and maintain.</p>
+          </div>
+          <div class="feature" role="listitem">
+            <div class="icon" aria-hidden="true">4</div>
+            <h3>Components</h3>
+            <p>
+              Hero, cards, testimonials, pricing, and contact form included.
+            </p>
+          </div>
+          <div class="feature" role="listitem">
+            <div class="icon" aria-hidden="true">5</div>
+            <h3>Accessible Basics</h3>
+            <p>Color contrast, focus styles, and ARIA labels where relevant.</p>
+          </div>
+          <div class="feature" role="listitem">
+            <div class="icon" aria-hidden="true">6</div>
+            <h3>Clean Structure</h3>
+            <p>
+              Well-commented code and organized sections to customize quickly.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <div class="container">
+        <h2>About your company</h2>
+        <p class="lead">
+          Share your mission, values, and the problems you solve for customers
+          in a concise, skimmable way.
+        </p>
+        <div class="about">
+          <div class="card">
+            <h3>Why choose us</h3>
+            <p>
+              We focus on simplicity, performance, and outstanding support to
+              help you grow with confidence.
+            </p>
+            <ul class="list">
+              <li>✅ 10+ years of experience</li>
+              <li>✅ Friendly, responsive team</li>
+              <li>✅ Transparent pricing</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>What we do</h3>
+            <p>
+              Consulting, web development, and training services tailored to
+              SMEs and startups.
+            </p>
+            <ul class="list">
+              <li>• Website design & development</li>
+              <li>• UX/UI consulting</li>
+              <li>• Training & workshops</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing">
+      <div class="container">
+        <h2>Simple pricing</h2>
+        <p class="lead">
+          Pick a plan that fits. You can rename these tiers or keep a single
+          offer.
+        </p>
+        <div class="pricing" role="list">
+          <div class="plan" role="listitem" aria-label="Starter plan">
+            <div class="chip">Starter</div>
+            <div class="price">$9</div>
+            <ul class="list">
+              <li>Single page license</li>
+              <li>Basic components</li>
+              <li>Email support</li>
+            </ul>
+            <a class="btn" href="#contact">Choose Starter</a>
+          </div>
+          <div class="plan pro" role="listitem" aria-label="Pro plan">
+            <div class="chip">Best value</div>
+            <div class="price">$19</div>
+            <ul class="list">
+              <li>Single page + blog section</li>
+              <li>Extra components</li>
+              <li>Priority support</li>
+            </ul>
+            <a class="btn" href="#contact">Choose Pro</a>
+          </div>
+          <div class="plan" role="listitem" aria-label="Agency plan">
+            <div class="chip">Agency</div>
+            <div class="price">$49</div>
+            <ul class="list">
+              <li>Multi-use license</li>
+              <li>All components</li>
+              <li>Figma file (optional)</li>
+            </ul>
+            <a class="btn" href="#contact">Choose Agency</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials">
+      <div class="container">
+        <h2>What clients say</h2>
+        <div class="testimonials" role="list">
+          <div class="quote" role="listitem">
+            “Fast to set up and looks professional out of the box.”
+          </div>
+          <div class="quote" role="listitem">
+            “Clean code, easy to customize. Great support!”
+          </div>
+          <div class="quote" role="listitem">
+            “Perfect for our startup website launch.”
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section aria-label="call to action">
+      <div class="container">
+        <div class="cta">
+          <div>
+            <h2>Ready to launch?</h2>
+            <p class="lead">
+              Use BizOne to publish your corporate site today. Customize colors,
+              text, and images in minutes.
+            </p>
+          </div>
+          <div style="text-align: right">
+            <a class="btn" href="#contact">Get BizOne</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="container">
+        <h2>Contact us</h2>
+        <p class="lead">
+          Have questions or want a custom version? Send us a message.
+        </p>
+        <div class="contact-grid">
+          <form
+            class="card"
+            onsubmit="return submitForm(event)"
+            aria-label="contact form"
+          >
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" required placeholder="Your name" />
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                required
+                placeholder="you@example.com"
+              />
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                placeholder="How can we help?"
+              ></textarea>
+            </div>
+            <button class="btn" type="submit">Send message</button>
+            <p
+              id="form-status"
+              class="small"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+          <div class="card">
+            <h3>Office</h3>
+            <p class="small">123 Anywhere St, Bangkok 10110</p>
+            <h3>Hours</h3>
+            <p class="small">Mon-Fri · 09:00-17:00 (UTC+7)</p>
+            <h3>Contact</h3>
+            <p class="small">hello@yourcompany.com · +66 2 000 0000</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container footer-grid">
+        <div>
+          <div class="brand"><span class="brand-icon"></span> BizOne</div>
+          <p class="small">
+            © <span id="year"></span> Your Company. All rights reserved.
+          </p>
+        </div>
+        <div>
+          <strong class="small">Company</strong>
+          <ul class="list">
+            <li>About</li>
+            <li>Careers</li>
+            <li>Press</li>
+          </ul>
+        </div>
+        <div>
+          <strong class="small">Resources</strong>
+          <ul class="list">
+            <li>Blog</li>
+            <li>Docs</li>
+            <li>Support</li>
+          </ul>
+        </div>
+        <div>
+          <strong class="small">Legal</strong>
+          <ul class="list">
+            <li>Terms</li>
+            <li>Privacy</li>
+            <li>Licensing</li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
